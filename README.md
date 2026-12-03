@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Felipe Rubilar 👋
+# Hola, soy Felipe Rubilar
 
 <a href="https://github.com/FeliRow196">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3500&pause=900&color=2D8B71&center=true&vCenter=true&width=560&lines=Estudiante+de+Ingenier%C3%ADa+Civil+en+Inform%C3%A1tica;Apps+con+IA+que+resuelven+problemas+reales;%F0%9F%8F%86+1er+lugar+Semana_i%2B+UDD+2026" alt="Estudiante de Ingeniería Civil en Informática · Apps con IA que resuelven problemas reales · 1er lugar Semana_i+ UDD 2026">
