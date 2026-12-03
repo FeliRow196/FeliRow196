@@ -13,13 +13,13 @@
 
 ---
 
-## 🙋 Sobre mí
+## Sobre mí
 
-- 🎓 Estudiante de **Ingeniería Civil en Informática e Innovación Tecnológica** en la **Universidad del Desarrollo** (Concepción), por comenzar tercer año.
+- Estudiante de **Ingeniería Civil en Informática e Innovación Tecnológica** en la **Universidad del Desarrollo** (Concepción), por comenzar tercer año.
 - 🏆 Gané el **1er lugar del Concurso Semana_i+ 2026** con [Calendario UDD | Mi Semana](https://github.com/FeliRow196/Calendario_UDD_Mi_Semana), una app de bienestar estudiantil con IA.
-- 💡 Me motiva crear aplicaciones que resuelvan problemas cotidianos: el estrés académico, las finanzas personales, el comercio de barrio y la seguridad en Chile.
-- 🤖 Integro **inteligencia artificial (Google Gemini)** en apps web y móviles, siempre con un backend que protege las claves.
-- 🚀 Próximamente trabajaré en **desafíos reales junto a una empresa** como parte de mi carrera.
+- Me motiva crear aplicaciones que resuelvan problemas cotidianos: el estrés académico, las finanzas personales, el comercio de barrio y la seguridad en Chile.
+- Integro **inteligencia artificial (Google Gemini)** en apps web y móviles, siempre con un backend que protege las claves.
+- Próximamente trabajaré en **desafíos reales junto a una empresa** como parte de mi carrera.
 
 ## 🛠️ Tecnologías
 
